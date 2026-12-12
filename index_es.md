@@ -4,6 +4,31 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-12
+
+Hola, soy el desarrollador de la app.
+
+A partir de los comentarios que nos enviaron, esta actualización te permite fijar las horas al minuto y escribir entradas más largas en el diario, y corrige algunos problemas. Los cambios están incluidos en la **versión 1.0.105**, así que actualiza a la última versión.
+
+## Detalles de la actualización
+
+1. **Ahora puedes fijar al minuto la hora de las tareas, de la agenda y de los recordatorios.** También corregimos un problema por el que una hora como 10:07 cambiaba a un tramo de 15 minutos al editar otra cosa en la pantalla de detalles de la tarea.
+2. **Ahora puedes escribir hasta 5000 caracteres en el diario** (antes, 1500).
+3. **Corregimos un problema por el que la app volvía a pedir permiso de Google Drive aunque ya lo hubieras dado (app de Android).** También corregimos un problema poco frecuente por el que la sincronización seguía fallando.
+4. **Corregimos un problema por el que los botones de la parte inferior de la pantalla de concentración quedaban ocultos detrás de los botones de navegación del teléfono (app de Android).**
+5. **El número "hasta ahora" de la caja de recompensa ya no parece tu cantidad de estrellas.** Ahora indica que cuenta las tareas, rutinas y sesiones de concentración que has completado. Además, el mismo tipo de mensaje ya no aparece dos veces seguidas.
+6. **En el horario semanal de la app de Windows, las tareas seguidas de menos de 15 minutos ahora se muestran una al lado de otra en lugar de superponerse.**
+
+**Si usas la app en el teléfono y en el PC, actualiza todos tus dispositivos a la 1.0.105.** Si editas una entrada del diario de más de 1500 caracteres en una versión anterior, el final puede guardarse recortado y ese cambio puede sincronizarse con tus otros dispositivos.
+
+Esta actualización también nació de los comentarios que nos enviaron con **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"**. ¡Gracias!
+
+Si algo no funciona bien o hay algo que te gustaría mejorar, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com). Haré todo lo posible por tener en cuenta tus comentarios y seguir mejorando la app.
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-11-18
 
 Hola, soy el desarrollador de la app.

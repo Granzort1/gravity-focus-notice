@@ -4,6 +4,31 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-12 Update Notice
+
+Hello, I'm the app developer.
+
+Based on your feedback, this update lets you set times to the minute and write longer diary entries, and fixes a few problems. The changes are included in **version 1.0.105**, so please update to the latest version.
+
+## Update Details
+
+1. **You can now set task, schedule, and reminder times to the minute.** We also fixed an issue where a time like 10:07 changed to a 15-minute step when you edited something else on the task details screen.
+2. **You can now write up to 5,000 characters in your diary** (up from 1,500).
+3. **We fixed an issue where the app asked for Google Drive permission again even though you had already allowed it (Android app).** We also fixed a rare issue where sync kept failing.
+4. **We fixed an issue where the buttons at the bottom of the focus screen were hidden behind your phone's navigation buttons (Android app).**
+5. **The "so far" number in reward boxes no longer looks like your star count.** It now says that it counts the tasks, routines, and focus sessions you've finished. The same kind of message also no longer shows up twice in a row.
+6. **In the Windows app's weekly timetable, back-to-back tasks shorter than 15 minutes are now shown side by side instead of overlapping.**
+
+**If you use the app on both your phone and PC, please update all your devices to 1.0.105.** If you edit a diary entry longer than 1,500 characters in an older version, the end of it may be cut off when it's saved, and that change may sync to your other devices.
+
+This update also started from the feedback you sent through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"**. Thank you.
+
+If anything isn't working well or there's something you'd like to see improved, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com). I'll do my best to reflect your feedback and keep improving the app.
+
+Thank you.
+
+---
+
 ## 2026-11-18 Update Notice
 
 Hello, I'm the app developer.
