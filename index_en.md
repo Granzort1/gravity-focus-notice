@@ -4,6 +4,33 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-14 Terms of Service Update
+
+Hello, I'm the app developer.
+
+We are adding one article to the Terms of Service for "**Shared to-dos**", an optional feature coming soon that lets people you invite use a to-do list together. The updated terms take effect on **December 21, 2026**.
+
+## What is changing
+
+**A new article on "Shared to-dos" is added.** It reads as follows.
+
+1. "Shared to-dos" lets people you invite use a to-do list together. List content is encrypted on members' devices before it is stored on the server, and the operator cannot read it.
+2. Members must not post the following content or engage in the following conduct in this feature: content that is illegal or harms others, sexual content, content that promotes hatred, discrimination or violence, harassing or threatening others, posting other people's personal information without permission, and advertising or spam.
+3. Members can report a list or a member with "Report" in the app. The person who created a list can remove members, and members can leave a list at any time.
+4. When a report is received, the operator may, after review, remove the member from the list or delete the list, and may restrict use of this feature for repeated or serious violations.
+5. Because the operator cannot see list content, it does not review content in advance. Reports are handled on the basis of what the reporter writes and sends.
+6. If this feature is discontinued, we will give at least 90 days' notice and then delete the lists stored on the server.
+
+- If you don't use this feature, nothing changes in how you use the app today.
+- The feature will be provided through app updates after the effective date. After updating, you can read the full updated terms in **"More"** › **"Legal"** › **"Terms of Service"**.
+- The Privacy Policy is also updated with the same effective date (December 21, 2026). You can see what changes in the notice at the top of the [Privacy Policy](https://granzort1.github.io/gravity-focus-privacy/index_en.html).
+
+If you have any questions or comments about this update, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com).
+
+Thank you.
+
+---
+
 ## 2026-12-12 Update Notice
 
 Hello, I'm the app developer.

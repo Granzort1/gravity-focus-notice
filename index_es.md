@@ -4,6 +4,33 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Actualización de los Términos de servicio — 2026-12-14
+
+Hola, soy el desarrollador de la app.
+
+Añadimos un artículo a los Términos de servicio para "**Tareas compartidas**", una función opcional que llegará pronto y que permite usar una lista de tareas junto con las personas que invites. Los términos actualizados entran en vigor el **21 de diciembre de 2026**.
+
+## Qué cambia
+
+**Se añade un artículo nuevo sobre "Tareas compartidas".** Dice lo siguiente.
+
+1. "Tareas compartidas" permite usar una lista de tareas junto con las personas que invites. El contenido de la lista se cifra en los dispositivos de los miembros antes de guardarse en el servidor, y el operador no puede leerlo.
+2. Los miembros no deben publicar el siguiente contenido ni realizar las siguientes conductas en esta función: contenido ilegal o que dañe a otras personas, contenido sexual, contenido que fomente el odio, la discriminación o la violencia, acosar o amenazar a otras personas, publicar datos personales de terceros sin permiso, y publicidad o spam.
+3. Los miembros pueden denunciar una lista o a un miembro con "Denunciar" en la app. Quien creó la lista puede quitar miembros, y los miembros pueden salir de una lista en cualquier momento.
+4. Cuando se recibe una denuncia, el operador puede, tras revisarla, quitar al miembro de la lista o eliminar la lista, y puede restringir el uso de esta función ante infracciones reiteradas o graves.
+5. Como el operador no puede ver el contenido de las listas, no lo revisa de antemano. Las denuncias se tramitan a partir de lo que la persona denunciante escribe y envía.
+6. Si esta función se discontinúa, avisaremos con al menos 90 días de antelación y después eliminaremos las listas guardadas en el servidor.
+
+- Si no usas esta función, no cambia nada en la forma en que usas la app hoy.
+- La función se ofrecerá mediante actualizaciones de la app después de la fecha de entrada en vigor. Tras actualizar, podrás leer los términos completos en **"Más"** › **"Información legal"** › **"Términos de servicio"**.
+- La Política de privacidad también se actualiza con la misma fecha de entrada en vigor (21 de diciembre de 2026). Puedes ver qué cambia en el aviso que aparece al principio de la [Política de privacidad](https://granzort1.github.io/gravity-focus-privacy/index_en.html) (en inglés).
+
+Si tienes alguna pregunta o comentario sobre esta actualización, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com).
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-12-12
 
 Hola, soy el desarrollador de la app.
