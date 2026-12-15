@@ -4,7 +4,7 @@ title: Update Notices
 
 # Update Notices
 
-## 2026-12-15 Update Notice
+## 2026-12-16 Update Notice
 
 Hello, I'm the app developer.
 
