@@ -4,6 +4,37 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-15 Update Notice
+
+Hello, I'm the app developer.
+
+Based on your feedback, this update lets you move "Brain Dump" lines into tasks or events, choose the days for each routine item, and create repeating events, among other things, and fixes a few problems. The changes are included in **version 1.0.107**, so please update to the latest version.
+
+## Update Details
+
+1. **You can now move a line from "Brain Dump" into a task or an event.** Tap the move button at the right end of a line, then choose **"Add to Timetable"** to turn it into a task for today, or **"Add to Schedule"** to pick a date and turn it into an event in the "Schedule" menu. The line leaves Brain Dump, and tapping **"Undo"** right after brings it back.
+2. **You can now choose which days each routine item is for.** Pick days under **"Repeat on"** on the item's edit screen or in the add-item window, and the item appears only on those days. If you don't pick any, it appears every day, as before. Items that are off today are gathered under **"resting today"** at the bottom of the routine.
+3. **You can now create repeating events in the "Schedule" menu.** When you add or edit an event, choose Daily, Weekly, or Monthly under **"Repeat Frequency"**, and the event appears on every matching date in the calendar. When you edit or delete one, you can choose whether to change only that date or everything from that date on. A repeating task in the "Timetable" can also appear on the calendar: turn on **"Also show on calendar"** in its repeat settings and it becomes an appointment without a checkbox. Repeating is a Pro feature, as before.
+4. **When you finish a task that spans several days, it no longer appears from the next day on.** Tasks with a start date and a due date, and "Daily within the date range" repeats, used to stay crossed out every day until the due date. Now they are shown only through the day you finished them, and the time reminders for "Daily within the date range" stop as well. If you uncheck the task, it appears every day again.
+5. **"Daily within the date range" is now easier to use.**
+   - When you choose it in the repeat settings, a short explanation appears, and if you haven't set a due date yet, the due date calendar opens right away.
+   - Tap the period badge on the row (for example, "2/5 days") and choose **"Skip this date"** to remove it from the list for that day only. Tap **"Undo"** right after to put it back.
+   - Fixed a problem where changing a daily, weekly, or monthly repeat to "Daily within the date range" showed the whole period as already finished. If you change it from a date you've already finished, the new period starts the next day.
+6. **The time you finish a task is now recorded, and you can change it.** On a finished task's details screen, tap **"Completed at"** under "Time" to change the date and time. It is recorded for tasks you finish from this version on.
+7. **Fixed a problem where tasks checked off in the home screen widget were not saved to the app and disappeared (Android app).** The time you checked the task in the widget is kept as its completion time.
+8. **You can now attach a task without a time before or after a task that has one.** In the "Timetable" list (the "Day" view in the Windows app), press and hold a task and drag it toward something like a meeting or a meal. It stays there with a label such as "Before ○○" or "After ○○". Tap the label to move it or choose **"Detach"**.
+9. **Fixed a problem that made it hard to edit events in other months in the "Schedule" menu.** Tap a date in the calendar and that day's events appear right below the calendar. If you only switch months, **"Events in the month"** lists all the events of that month.
+
+**If you use the app on both your phone and PC, please update all your devices to 1.0.107.** In older versions, routine items with chosen days appear every day, and repeating events don't show properly in the calendar.
+
+This update also started from the feedback you sent through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"**. Thank you.
+
+If anything isn't working well or there's something you'd like to see improved, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com). I'll do my best to reflect your feedback and keep improving the app.
+
+Thank you.
+
+---
+
 ## 2026-12-14 Terms of Service Update
 
 Hello, I'm the app developer.

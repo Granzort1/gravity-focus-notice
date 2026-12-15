@@ -4,6 +4,37 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-15
+
+Hola, soy el desarrollador de la app.
+
+A partir de los comentarios que nos enviaron, esta actualización te permite pasar líneas de "Descarga mental" a tareas o eventos, elegir los días de cada elemento de una rutina y crear eventos que se repiten, entre otras cosas, y corrige algunos problemas. Los cambios están incluidos en la **versión 1.0.107**, así que actualiza a la última versión.
+
+## Detalles de la actualización
+
+1. **Ahora puedes pasar una línea de "Descarga mental" a una tarea o a un evento.** Toca el botón de mover al final de la línea y elige **"Agregar al horario"** para convertirla en una tarea de hoy, o **"Agregar a la agenda"** para elegir una fecha y convertirla en un evento del menú "Agenda". La línea sale de Descarga mental y, si tocas **"Deshacer"** justo después, vuelve a su lugar.
+2. **Ahora puedes elegir qué días toca cada elemento de una rutina.** Elige los días en **"Días de repetición"**, en la pantalla de edición del elemento o en la ventana para agregar elementos, y el elemento aparecerá solo esos días. Si no eliges ninguno, aparece todos los días, como hasta ahora. Los elementos que hoy no tocan se agrupan al final de la rutina, en **"en descanso hoy"**.
+3. **Ahora puedes crear eventos que se repiten en el menú "Agenda".** Al agregar o editar un evento, elige Diario, Semanal o Mensual en **"Frecuencia de repetición"** y el evento aparecerá en todas las fechas correspondientes del calendario. Al editarlo o eliminarlo, puedes elegir si cambias solo esa fecha o todo desde esa fecha en adelante. Una tarea repetida del "Horario" también puede aparecer en el calendario: activa **"Mostrar también en el calendario"** en su configuración de repetición y pasará a ser una cita sin casilla. La repetición sigue siendo una función Pro.
+4. **Cuando completas una tarea de varios días, deja de aparecer desde el día siguiente.** Las tareas con fecha de inicio y fecha límite, y las repeticiones "Cada día del período", seguían apareciendo tachadas todos los días hasta la fecha límite. Ahora se muestran solo hasta el día en que las completaste, y los recordatorios de hora de "Cada día del período" también se detienen. Si desmarcas la tarea, vuelve a aparecer todos los días.
+5. **"Cada día del período" ahora es más fácil de usar.**
+   - Al elegirla en la configuración de repetición aparece una breve explicación y, si aún no has puesto fecha límite, el calendario de fecha límite se abre enseguida.
+   - Toca la marca de período de la fila (por ejemplo, "2/5 días") y elige **"Omitir esta fecha"** para quitarla de la lista solo ese día. Toca **"Deshacer"** justo después para volver a ponerla.
+   - Corregimos un problema por el que, al cambiar una repetición diaria, semanal o mensual a "Cada día del período", todo el período aparecía como ya completado. Si la cambias desde una fecha que ya completaste, el nuevo período empieza al día siguiente.
+6. **Ahora se registra la hora en que completas una tarea, y puedes cambiarla.** En la pantalla de detalles de una tarea completada, toca **"Completado a las"**, debajo de "Hora", para cambiar la fecha y la hora. Se registra en las tareas que completes a partir de esta versión.
+7. **Corregimos un problema por el que las tareas marcadas en el widget de la pantalla de inicio no se guardaban en la app y desaparecían (app de Android).** La hora en que marcaste la tarea en el widget se conserva como su hora de finalización.
+8. **Ahora puedes colocar una tarea sin hora justo antes o después de una que sí la tiene.** En la lista del "Horario" (en la app de Windows, la vista "Día"), mantén pulsada una tarea y arrástrala hacia algo como una reunión o una comida. Se queda ahí con una etiqueta como "Antes de ○○" o "Después de ○○". Toca la etiqueta para moverla o elige **"Desvincular"**.
+9. **Corregimos un problema que dificultaba editar los eventos de otros meses en el menú "Agenda".** Toca una fecha en el calendario y los eventos de ese día aparecen justo debajo del calendario. Si solo cambias de mes, **"Eventos del mes"** muestra todos los eventos de ese mes.
+
+**Si usas la app en el teléfono y en el PC, actualiza todos tus dispositivos a la 1.0.107.** En versiones anteriores, los elementos de rutina con días elegidos aparecen todos los días, y los eventos que se repiten no se muestran bien en el calendario.
+
+Esta actualización también nació de los comentarios que nos enviaron con **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"**. ¡Gracias!
+
+Si algo no funciona bien o hay algo que te gustaría mejorar, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com). Haré todo lo posible por tener en cuenta tus comentarios y seguir mejorando la app.
+
+Gracias.
+
+---
+
 ## Actualización de los Términos de servicio — 2026-12-14
 
 Hola, soy el desarrollador de la app.
