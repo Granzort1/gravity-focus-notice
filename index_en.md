@@ -8,7 +8,7 @@ title: Update Notices
 
 Hello, I'm the app developer.
 
-Based on your feedback, this update adds a **"Calendar"** widget for your home screen (Android app). The changes are included in **version 1.0.109**, so please update to the latest version. The update will be available from December 19 after the store review, and it may show up a little later on some devices.
+Based on your feedback, this update adds a **"Calendar"** widget for your home screen (Android app). The changes are included in **version 1.0.109**, so please update to the latest version. After the store review, the update should be available within a day at the latest.
 
 ## Update Details
 
