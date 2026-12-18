@@ -8,7 +8,7 @@ title: Avisos de actualización
 
 Hola, soy el desarrollador de la app.
 
-A partir de los comentarios que nos enviaron, esta actualización agrega un widget de **"Calendario"** para la pantalla de inicio (app de Android). Los cambios están incluidos en la **versión 1.0.109**, así que actualiza a la última versión.
+A partir de los comentarios que nos enviaron, esta actualización agrega un widget de **"Calendario"** para la pantalla de inicio (app de Android). Los cambios están incluidos en la **versión 1.0.109**, así que actualiza a la última versión. La actualización estará disponible a partir del 19 de diciembre, tras la revisión de la tienda, y en algunos dispositivos puede aparecer un poco más tarde.
 
 ## Detalles de la actualización
 
