@@ -4,6 +4,31 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-18 Update Notice
+
+Hello, I'm the app developer.
+
+Based on your feedback, this update adds a **"Calendar"** widget for your home screen (Android app). The changes are included in **version 1.0.109**, so please update to the latest version.
+
+## Update Details
+
+1. **A new "Calendar" widget shows your month on the home screen (Android app, Pro feature).** Touch and hold an empty spot on your home screen, open the widget list, and add **"Calendar"** from Gravity Focus.
+   - Days with events get a dot under the date, and today is marked with a circle.
+   - The bottom line shows your next upcoming event with its date and time.
+   - Use the arrows at the top to look from last month to three months ahead, and tap **"Today"** to come back to this month.
+   - Tap a date, or the event on the bottom line, to open the app's "Schedule" menu on that date.
+2. **A few things to know when using the Calendar widget.**
+   - The widget shows only the events you've added in this app. Events you see alongside them by connecting **"Phone calendar"** in the "Schedule" menu (Google Calendar and others) do not appear in the widget.
+   - Events edited on another device, and items you check off in the other home screen widgets, show up in the Calendar widget after you open the app on this phone and syncing finishes.
+
+This update also started from the feedback you sent through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"**. Thank you.
+
+If anything isn't working well or there's something you'd like to see improved, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com). I'll do my best to reflect your feedback and keep improving the app.
+
+Thank you.
+
+---
+
 ## 2026-12-16 Update Notice
 
 Hello, I'm the app developer.

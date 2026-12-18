@@ -4,6 +4,31 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-18
+
+Hola, soy el desarrollador de la app.
+
+A partir de los comentarios que nos enviaron, esta actualización agrega un widget de **"Calendario"** para la pantalla de inicio (app de Android). Los cambios están incluidos en la **versión 1.0.109**, así que actualiza a la última versión.
+
+## Detalles de la actualización
+
+1. **Un nuevo widget de "Calendario" muestra tu mes en la pantalla de inicio (app de Android, función Pro).** Mantén presionado un espacio vacío de la pantalla de inicio, abre la lista de widgets y agrega **"Calendario"** de Gravity Focus.
+   - Los días con eventos tienen un punto debajo de la fecha, y el día de hoy aparece marcado con un círculo.
+   - La línea de abajo muestra tu próximo evento con su fecha y hora.
+   - Con las flechas de arriba puedes ver desde el mes pasado hasta tres meses más adelante, y al tocar **"Hoy"** vuelves a este mes.
+   - Toca una fecha, o el evento de la línea de abajo, para abrir el menú "Agenda" de la app en esa fecha.
+2. **Algunas cosas que conviene saber al usar el widget de Calendario.**
+   - El widget muestra solo los eventos que agregaste en esta app. Los eventos que ves junto a ellos al conectar **"Calendario del teléfono"** en el menú "Agenda" (Google Calendar y otros) no aparecen en el widget.
+   - Los eventos editados en otro dispositivo, y lo que marcas como hecho en los otros widgets de la pantalla de inicio, aparecen en el widget de Calendario después de abrir la app en este teléfono y de que termine la sincronización.
+
+Esta actualización también nació de los comentarios que nos enviaron con **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"**. ¡Gracias!
+
+Si algo no funciona bien o hay algo que te gustaría mejorar, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com). Haré todo lo posible por tener en cuenta tus comentarios y seguir mejorando la app.
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-12-16
 
 Hola, soy el desarrollador de la app.
