@@ -4,6 +4,27 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Actualización de la Política de privacidad — 2026-12-19
+
+Hola, soy el desarrollador de la app.
+
+Actualizamos la Política de privacidad para poder responderte dentro de la app a los comentarios que envías con **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"**. La política actualizada entra en vigor el **26 de diciembre de 2026**.
+
+## Qué cambia
+
+1. **Podremos responder a tus comentarios dentro de la app.** Al enviar un comentario, se envía también un "número de respuesta" aleatorio que la app crea en tu dispositivo, y tus comentarios y nuestras respuestas se guardan en nuestro servidor junto con ese número. El número de respuesta no se vincula con tu cuenta, tu nombre, tu correo electrónico ni el identificador de dispositivo que se usa para las estadísticas de uso.
+2. **Las respuestas solo se usan para contestar a los comentarios que enviaste.** Nunca las usamos para publicidad ni promociones.
+3. **Puedes borrar la conversación cuando quieras.** Toca "**Borrar conversación**" en la pantalla de la conversación para borrarla de tu dispositivo, de nuestro servidor y de la copia que nos llega. Si no lo haces, las copias de nuestro servidor y de nuestro lado se borran automáticamente 90 días después del último mensaje, y la conversación guardada en tu dispositivo se puede seguir leyendo en la app.
+
+- Si no envías comentarios, no cambia nada en la forma en que usas la app hoy.
+- La función de respuesta estará disponible en la versión más reciente de la app a partir del 26 de diciembre. Puedes ver todos los cambios en el aviso que aparece al principio de la [Política de privacidad](https://granzort1.github.io/gravity-focus-privacy/index_en.html) (en inglés).
+
+Si tienes alguna pregunta o comentario sobre esta actualización, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com).
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-12-18
 
 Hola, soy el desarrollador de la app.

@@ -4,6 +4,27 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-19 Privacy Policy Update
+
+Hello, I'm the app developer.
+
+We are updating the Privacy Policy so that we can reply inside the app to the feedback you send through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"**. The updated policy takes effect on **December 26, 2026**.
+
+## What is changing
+
+1. **We will be able to reply to your feedback inside the app.** When you send feedback, a random "reply number" that the app creates on your device is sent with it, and your feedback and our replies are stored on our server with this number. The reply number is not linked to your account, name, email, or the device identifier used for usage statistics.
+2. **Replies are used only to answer the feedback you sent.** We never use them for advertising or promotion.
+3. **You can delete the conversation yourself.** Tap "**Delete conversation**" on the conversation screen to delete it from your device, our server, and the copy delivered to us. Otherwise, the copies on our server and on our side are deleted automatically 90 days after the last message, and the conversation saved on your device stays readable in the app.
+
+- If you don't send feedback, nothing changes in how you use the app today.
+- The reply feature will be available in the latest version of the app on or after December 26. You can see all the changes in the notice at the top of the [Privacy Policy](https://granzort1.github.io/gravity-focus-privacy/index_en.html).
+
+If you have any questions or comments about this update, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com).
+
+Thank you.
+
+---
+
 ## 2026-12-18 Update Notice
 
 Hello, I'm the app developer.
