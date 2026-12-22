@@ -4,6 +4,44 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-21
+
+Hola, soy el desarrollador de la app.
+
+Esta actualización agrega **"Tareas compartidas"**, para usar una lista de tareas junto con amigos o familiares; **"Añadir rápido"**, para poner la fecha y la hora en una sola línea; y **"Nivel de hoy"**, que sube según lo que terminas en el día. Los cambios están incluidos en la **versión 1.0.112**, así que actualiza a la última versión. Tras la revisión de la tienda, la actualización estará disponible en un día como máximo.
+
+## Detalles de la actualización
+
+1. **Invita a tus amigos y usen juntos una lista de tareas.** En **"Más"** › **"Tareas compartidas"**, crea una lista con **"Crear lista"** y luego toca **"Invitar"** en el menú (⋮) de arriba a la derecha de la pantalla de la lista para enviar el código a la otra persona. Esa persona se une escribiendo el código en **"Más"** › **"Tareas compartidas"** › **"Unirse con código"**.
+   - Cualquier miembro puede agregar y marcar tareas, y los cambios aparecen poco después en la app de los demás miembros.
+   - Cada código de invitación se puede usar una sola vez, hasta la hora que aparece debajo del código (unos dos días después).
+   - Con el plan gratuito, dos personas pueden compartir una lista. Con Pro, puedes crear hasta cinco listas, con hasta cuatro personas en cada una.
+   - La otra persona también debe haber iniciado sesión en la app de Android o de Windows.
+   - Completar tareas compartidas no cuenta para cajas ni estrellas.
+2. **Muestra tu estado de concentración solo si quieres.** Activa **"Mostrar mi estado de concentración"** en la parte de abajo de la pantalla de la lista y empieza a concentrarte tocando ▶ en una tarea de **"Horario"**. Los demás miembros verán "concentrándose" y el tiempo restante en la tarjeta de Tareas compartidas de su pantalla de Horario. No ven en qué te concentras, y este ajuste empieza desactivado.
+   - Si a otro miembro le quedan 10 minutos o más de concentración, toca **"Empezar juntos"** en la tarjeta para empezar una sesión que termine a la misma hora.
+3. **El dueño de la lista puede quitar miembros, y los miembros pueden salir cuando quieran.** El dueño quita a alguien con el botón junto a su nombre en la pantalla de la lista (**"Quitar"**), y los miembros salen con **"Salir"** en el menú (⋮) de arriba a la derecha. Una persona quitada no puede volver a unirse hasta recibir un nuevo código de invitación.
+4. **Puedes denunciar contenidos o miembros.** Envía una denuncia con **"Denunciar"** en el menú (⋮) de arriba a la derecha de la pantalla de la lista y la revisaré. Lo que escribas en la denuncia llega al desarrollador; el contenido de la lista no se envía.
+5. **Los nombres y el contenido de las listas se cifran en tu dispositivo antes de guardarse.** Las claves para descifrarlos solo están en los dispositivos de los miembros, así que ni siquiera el desarrollador puede ver los nombres de las listas ni las tareas.
+6. **Añade una tarea en una sola línea.** En la app de Android, usa la vista **"Lista"** de **"Horario"**; en la app de Windows, la vista **"Día"** de **"Horario"**. Escribe en el campo **"Añadir rápido…"** debajo de tu lista de tareas y pulsa Enter (o ⏎ a la derecha del campo) para añadirla al instante.
+   - Si pones una fecha, una hora o una duración después de @, como en "Dentista @mañana 15:00 1 h", la tarea queda en esa fecha y hora. Si solo pones la hora de inicio, dura una hora, y también puedes escribir la hora de fin, como "@15:00-16:30".
+   - Si pones una fecha después de !, como "!viernes", será la fecha límite (función Pro). La tarea aparece todos los días desde su día hasta la fecha límite y termina en cuanto la completas.
+   - Al tocar el campo aparece **"?"** a la derecha, donde puedes ver los símbolos que se pueden usar. Si algo quedó mal, toca **"Deshacer"** debajo del campo.
+7. **El "Nivel de hoy" sube según lo que terminas en el día.** Cada tarea, subtarea o elemento de rutina que terminas es un paso, y cada 25 minutos de concentración también. El nivel empieza en la Luna y pasa por Mercurio, Marte, Venus, Tierra, Neptuno, Urano, Saturno y Júpiter hasta llegar al Sol.
+   - Cuando ves el día de hoy, aparece a la izquierda del botón + abajo a la derecha de la pantalla **"Horario"**, como "Luna · Una cosa hecha"; en la vista **"Semana"** de la app de Windows, está dentro de la tarjeta **"Progreso de hoy"** a la derecha. Aparece cuando das tu primer paso del día.
+   - Tócalo para ver los diez niveles y cuántos pasos faltan para el siguiente.
+   - Empieza de nuevo cada día a medianoche. Las tareas terminadas en Tareas compartidas no cuentan.
+8. **Se corrigieron los registros de concentración y las marcas de rutina que a veces no coincidían.**
+   - La concentración que terminaba con la app en segundo plano se registraba como si hubiera durado hasta que volvías a la app.
+   - La concentración pausada desde el widget de la pantalla de inicio se registraba como terminada al acabarse el tiempo (app de Android).
+   - Al usar varios dispositivos, una rutina marcada hoy en otro dispositivo podía quedar desmarcada.
+
+Si algo no funciona bien o hay algo que te gustaría mejorar, escríbeme cuando quieras a [skadldh@gmail.com](mailto:skadldh@gmail.com). Haré todo lo posible por tener en cuenta tus comentarios y seguir mejorando la app.
+
+Gracias.
+
+---
+
 ## Actualización de la Política de privacidad — 2026-12-19
 
 Hola, soy el desarrollador de la app.

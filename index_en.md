@@ -4,6 +4,44 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-21 Update Notice
+
+Hello, I'm the app developer.
+
+This update adds **"Shared to-dos,"** which lets you use a to-do list together with friends or family, **"Quick add,"** which sets the date and time from a single line, and **"Today's level,"** which climbs as you finish things today. The changes are included in **version 1.0.112**, so please update to the latest version. After the store review, the update should be available within a day at the latest.
+
+## Update Details
+
+1. **Invite friends and use a to-do list together.** Go to **"More"** › **"Shared to-dos"**, create a list with **"Create a list"**, then tap **"Invite"** in the menu (⋮) at the top right of the list screen and send the code to the other person. They can join by entering the code in **"More"** › **"Shared to-dos"** › **"Join with a code"**.
+   - Any member can add and check off to-dos, and changes show up in the other members' apps shortly after.
+   - Each invite code can be used only once, until the time shown under the code (about two days later).
+   - On the free plan, two people can share one list. With Pro, you can create up to five lists, with up to four people in each list.
+   - The other person also needs to be signed in to the Android or Windows app.
+   - Finishing shared to-dos doesn't count toward boxes or stars.
+2. **Show your focus status, only if you want to.** Turn on **"Show my focus status"** near the bottom of the list screen, then start focusing by tapping ▶ on a to-do in **"Timetable"**. Other members will see "focusing" and the time left on the Shared to-dos card on their Timetable screen. They don't see what you're focusing on, and this setting is off at first.
+   - If another member has 10 minutes or more of focus left, tap **"Start together"** on the card to start a focus session that ends at the same time.
+3. **The list owner can remove members, and members can leave anytime.** The owner removes someone with the button next to their name on the list screen (**"Remove"**), and members leave with **"Leave"** in the menu (⋮) at the top right. A removed person can't rejoin until they get a new invite code.
+4. **You can report content or members.** Send a report with **"Report"** in the menu (⋮) at the top right of the list screen, and I'll look into it. What you write in the report is sent to the developer; the list contents are not sent with it.
+5. **List names and contents are encrypted on your device before they're saved.** The keys to unlock them exist only on the members' devices, so even the developer can't see list names or to-dos.
+6. **Add a to-do in a single line.** In the Android app, use the **"List"** view of **"Timetable"**; in the Windows app, use the **"Day"** view of **"Timetable"**. Type in the **"Quick add…"** field below your to-do list and press Enter (or ⏎ at the right of the field) to add it right away.
+   - Put a date, time, or length after @, like "Dentist @tomorrow 3pm 1h", and it goes in at that date and time. If you only give a start time, it lasts one hour, and you can also write the end time, like "@3-4pm".
+   - Put a date after !, like "!friday", to set a due date (Pro feature). The to-do shows every day from its day until the due date, and it's done once you finish it.
+   - Tap the field and a **"?"** appears at the right, showing the symbols you can use. If something went in wrong, tap **"Undo"** below the field.
+7. **"Today's level" climbs as you finish things today.** Each task, subtask, or routine item you finish is one step, and so is every 25 minutes of focus. Your level starts at the Moon and moves through Mercury, Mars, Venus, Earth, Neptune, Uranus, Saturn, and Jupiter up to the Sun.
+   - When you're viewing today, it appears to the left of the + button at the bottom right of the **"Timetable"** screen, like "Moon · One thing done"; in the Windows app's **"Week"** view, it's inside the **"Today's progress"** card on the right. It shows up after your first step of the day.
+   - Tap it to see all ten levels and how many steps are left until the next one.
+   - It starts fresh every day at midnight. Items finished in Shared to-dos don't count.
+8. **Fixed focus records and routine checks that sometimes didn't match.**
+   - Focus that ended while the app was in the background was recorded as if it lasted until you came back to the app.
+   - Focus paused from the home screen widget was recorded as finished when its time ran out (Android app).
+   - When using several devices, a routine checked today on another device could become unchecked.
+
+If anything isn't working well or there's something you'd like to see improved, please email me anytime at [skadldh@gmail.com](mailto:skadldh@gmail.com). I'll do my best to reflect your feedback and keep improving the app.
+
+Thank you.
+
+---
+
 ## 2026-12-19 Privacy Policy Update
 
 Hello, I'm the app developer.
