@@ -4,6 +4,30 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-24 Update Notice
+
+Hello, I'm the app developer.
+
+This update makes the Timetable screen easier to use. The planet that was covering the Timetable screen has been removed, and the quick add field that sat inside the Timetable has been merged into the + button. In addition, routines can now be reordered, and an issue where part of the screen was not displayed has been fixed. The changes are included in **version 1.0.114**, so please update to the latest version. After the store review, the update should be available on the 24th, or on the 25th at the latest.
+
+## Update Details
+
+1. **The "Timetable" screen is now easier to use.**
+   - **Adding a to-do:** Tap the + button at the bottom right, and a field for typing the to-do name opens at the bottom of the screen (right above the keyboard in the Android app). Type a name and tap **"Add"** to add it right away; the field stays open, so you can keep adding more. You can still type a date and time together, as in "Dentist @tomorrow 3pm", and tap **"Details"** if you also want to set repeat or reminders. The separate quick add field inside the Timetable (**"Quick add…"**) has been merged into this + button.
+   - **"Shared" tab:** **"Shared to-dos"**, which used to sit at the bottom of the screen, has moved to its own tab. The view switcher to the right of the "Today's tasks" title now has three options, **"List \| Timeline \| Shared"**, and tapping **"Shared"** shows the list you share with others. You can check items off and add to-dos right there. In the Windows app, the **"Day \| Week"** button at the top of the screen has become these three options (**"List"** is the former **"Day"** view, and **"Timeline"** is the former **"Week"** view).
+   - **Planet indicator ("Today's level"):** The planet indicator that always floated to the left of the + button, such as "Moon · One thing done", was covering the Timetable, so it has been removed.
+   - Fixed the flying star effect not playing when you checked off a repeating to-do for the first time that day.
+   - Fixed the + button disappearing in the Windows app after typing in the **"Quick add…"** field.
+2. **You can now reorder routines on the "Routine" screen.** Tap the ↕ button at the top right, and a handle appears on the left of each routine card. Drag the handles to change the order, then tap the ✓ button to finish. Also fixed the Routine screen appearing empty right after signing in with a Google account from guest mode.
+3. **In "More" › "Notifications", you can choose the vibration style for when you finish a to-do (Android app).** Tap **"Vibration style"** under **"Completion vibration"** to choose from seven styles; tap each one to feel it. If you don't want the vibration, turn off **"Completion vibration"**.
+4. **Fixed buttons at the very bottom of the screen being covered (Android app).** On phones with Back, Home and Recents buttons at the bottom of the screen, buttons at the very bottom — such as the send button in **"More"** › **"Contact & Feedback"** › **"Quick Feedback"** — were covered and hard to tap. Also fixed the bottom of the screen staying blank after you visited the Recents screen with the keyboard open.
+
+If something isn't working well or there's something you'd like to see changed, please let me know through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"** in the app or by email ([skadldh@gmail.com](mailto:skadldh@gmail.com)). I read every piece of feedback and will do my best to reflect as much of it as I can.
+
+Thank you.
+
+---
+
 ## 2026-12-21 Update Notice
 
 Hello, I'm the app developer.

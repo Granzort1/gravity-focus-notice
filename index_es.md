@@ -4,6 +4,30 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-24
+
+Hola, soy el desarrollador de la app.
+
+En esta actualización, la pantalla de Horario es más cómoda de usar. Se quitó el planeta que tapaba la pantalla de Horario, y el campo para añadir tareas rápidamente que estaba dentro del Horario se integró en el botón +. Además, ahora se puede cambiar el orden de las rutinas y se corrigió un error por el que parte de la pantalla no se mostraba. Los cambios están incluidos en la **versión 1.0.114**, así que actualiza a la última versión. Tras la revisión de la tienda, la actualización estará disponible el día 24 o, como muy tarde, el 25.
+
+## Detalles de la actualización
+
+1. **La pantalla "Horario" ahora es más cómoda de usar.**
+   - **Añadir una tarea:** Toca el botón + de abajo a la derecha y se abre, en la parte inferior de la pantalla (justo encima del teclado en la app de Android), un campo para escribir el nombre de la tarea. Escribe el nombre y toca **"Añadir"** para que se añada al momento; el campo sigue abierto, así que puedes añadir varias seguidas. Puedes seguir escribiendo la fecha y la hora juntas, como en "Dentista @mañana 15:00", y tocar **"Detalles"** si además quieres configurar la repetición o los avisos. El campo para añadir rápido que estaba aparte dentro del Horario (**"Añadir rápido…"**) se integró en este botón +.
+   - **Pestaña "Juntos":** **"Tareas compartidas"**, que antes estaba en la parte inferior de la pantalla, pasó a tener su propia pestaña. El selector de vista a la derecha del título "Pendientes de hoy" ahora tiene tres opciones, **"Lista \| Cronograma \| Juntos"**, y al tocar **"Juntos"** aparece la lista que compartes. Ahí mismo puedes marcar tareas o añadir nuevas. En la app de Windows, el botón **"Día \| Semana"** de la parte superior de la pantalla pasó a ser estas tres opciones (**"Lista"** es la antigua vista **"Día"** y **"Cronograma"** es la antigua vista **"Semana"**).
+   - **Indicador del planeta ("Nivel de hoy"):** El indicador del planeta que siempre flotaba a la izquierda del botón +, como "Luna · Una cosa hecha", tapaba el Horario, así que se quitó.
+   - Se corrigió que no apareciera el efecto de la estrella volando al marcar por primera vez en el día una tarea repetida.
+   - Se corrigió que, en la app de Windows, el botón + desapareciera después de escribir en el campo **"Añadir rápido…"**.
+2. **En la pantalla "Rutina" ahora puedes cambiar el orden de las rutinas.** Toca el botón ↕ de arriba a la derecha y aparece un tirador a la izquierda de cada tarjeta de rutina. Arrastra los tiradores para cambiar el orden y toca el botón ✓ para terminar. También se corrigió que la pantalla Rutina apareciera vacía justo después de iniciar sesión con una cuenta de Google tras usar la app como invitado.
+3. **En "Más" › "Notificaciones" puedes elegir el estilo de la vibración al terminar una tarea (app de Android).** Toca **"Estilo de vibración"**, debajo de **"Vibración al completar"**, para elegir entre siete estilos; al tocar cada uno, vibra con ese estilo. Si no quieres la vibración, desactiva **"Vibración al completar"**.
+4. **Se corrigió que los botones de la parte más baja de la pantalla quedaran tapados (app de Android).** En los teléfonos con los botones Atrás, Inicio y Recientes en la parte inferior de la pantalla, los botones situados abajo del todo —como el de enviar en **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"**— quedaban tapados y era difícil tocarlos. También se corrigió que la parte inferior de la pantalla quedara en blanco después de ir a la pantalla de Recientes con el teclado abierto.
+
+Si algo no funciona bien o hay algo que te gustaría que cambiara, cuéntamelo desde **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"** en la app o por correo ([skadldh@gmail.com](mailto:skadldh@gmail.com)). Leo todos los comentarios y haré lo posible por tener en cuenta el mayor número de ellos.
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-12-21
 
 Hola, soy el desarrollador de la app.
