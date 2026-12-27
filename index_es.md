@@ -4,6 +4,38 @@ title: Avisos de actualización
 
 # Avisos de actualización
 
+## Aviso de actualización — 2026-12-27
+
+Hola, soy el desarrollador de la app.
+
+Esta actualización añade **"Mis constelaciones"**, donde las estrellas se unen en una constelación a medida que terminas tareas, y un **"Mapa del espacio"** que se ilumina conforme reúnes constelaciones. También añade un recordatorio matutino, solo para quien quiera recibirlo, y corrige varias molestias en el Horario, las notificaciones y las actualizaciones de la app de Windows. Los cambios están incluidos en la **versión 1.0.119**, así que actualiza a la última versión. Tras la revisión de la tienda, la actualización estará disponible el día 27 o, como muy tarde, el 28.
+
+## Detalles de la actualización
+
+1. **Al terminar tareas en el "Horario", las estrellas se unen y forman una constelación.** Arriba a la derecha de la pantalla, donde antes estaba el número de ★, ahora hay un pequeño cielo nocturno.
+   - Cuando se unen entre 3 y 6 estrellas, se completa una constelación y puedes ponerle el nombre que quieras. Lo primero que terminas cada día avanza dos pasos, y puedes avanzar hasta cinco pasos al día.
+   - Al tocar el cielo nocturno, **"¿Con qué estrella sigues?"** te muestra dos cosas que podrías hacer ahora. Si eliges una, esa tarea queda marcada en el Horario.
+   - El número de ★ y **"Mi galaxia"** se ven al tocar este cielo nocturno.
+   - Si prefieres ver el número de ★ como antes, desactiva **"Mostrar mi constelación en el horario"** en **"Más"** › **"Ajustes avanzados"**. Aunque esté desactivado, tus estrellas se siguen acumulando y puedes verlas en **"Ver mis constelaciones"**, justo debajo.
+2. **La pantalla "Mi galaxia" ahora tiene un "Mapa del espacio".** Se abre al tocar **"Mis constelaciones"** en el botón **"Galaxia \| Mis constelaciones"** de la parte superior de la pantalla. Cada seis constelaciones se ilumina por completo un lugar, y hay 24 en total. La "Colección de constelaciones" que ya existía, donde se reúnen las estrellas de las cajas, ahora se llama **"Constelaciones cósmicas"**.
+3. **Puedes recibir un recordatorio por la mañana.** Después de completar tu primera constelación, la app te pregunta si quieres recibirlo, y solo lo envía si aceptas. Si pasas unos días sin abrir la app, el recordatorio también descansa. Puedes activarlo o desactivarlo en **"Más"** › **"Notificaciones"** › **"Recordatorio matutino"**. En la app de Windows solo aparece mientras el programa está abierto.
+4. **Se corrigieron varias molestias de la pantalla "Horario".**
+   - Si vuelves a tocar la marca de una rutina ya terminada, se quitan todas sus marcas. Si lo hiciste sin querer, toca **"Deshacer"**. Las estrellas que ya recibiste se conservan, y al marcarla otra vez no se reciben de nuevo.
+   - La pestaña **"Juntos"** ahora se puede ver en otras fechas. En las fechas pasadas se ve lo que se terminó ese día y, en las futuras, lo que queda por hacer. Solo se puede marcar en la fecha de hoy.
+   - El aviso que aparece al ver una fecha pasada se movió debajo del calendario, así que el calendario ya no sube ni baja al cambiar de fecha.
+   - Se corrigió que el año y el mes de la parte superior de la pantalla se cortaran cuando había una caja de recompensa.
+   - El movimiento al aparecer las tareas o al cambiar de pestaña ahora va siempre de arriba abajo.
+   - Se corrigió que una tarea apareciera como eliminada si pasaba la medianoche mientras la editabas, y que, al deshacer una tarea añadida con rapidez, se pudiera borrar otra distinta.
+5. **Se corrigió que no llegaran las notificaciones en un teléfono con la app recién instalada (app de Android).** Al instalar la app e iniciar sesión, si tienes avisos activados, la app te pregunta una vez si también quieres recibirlos en ese teléfono. También se corrigió que los avisos de las tareas cargadas al iniciar sesión no sonaran hasta reiniciar la app (también en la app de Windows).
+6. **La app de Windows ahora se puede actualizar desde la propia app.** Al tocar **"Actualizar ahora"** en el aviso de nueva versión, la app descarga e instala la actualización por sí misma. Funcionará a partir de la próxima actualización, una vez instalada esta versión. Si esta actualización se queda bloqueada, cierra la app por completo y vuelve a descargarla desde Microsoft Store.
+7. **Puedes usar la app tanto en el teléfono como en el PC.** En la app de Android, ve a **"Más"** › **"Obtener la app para Windows"** para enviar un enlace a tu PC. En la app de Windows, ve a **"Más"** › **"Obtener la app para Android"** y escanea el código QR con el teléfono. Ambas apps se descargan gratis; para sincronizar las tareas entre los dos dispositivos se necesita Pro.
+
+Si algo no funciona bien o hay algo que te gustaría que cambiara, cuéntamelo desde **"Más"** › **"Contacto y opiniones"** › **"Opinión rápida"** en la app o por correo ([skadldh@gmail.com](mailto:skadldh@gmail.com)). Leo todos los comentarios y haré lo posible por tener en cuenta el mayor número de ellos.
+
+Gracias.
+
+---
+
 ## Aviso de actualización — 2026-12-24
 
 Hola, soy el desarrollador de la app.

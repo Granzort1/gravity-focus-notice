@@ -4,6 +4,38 @@ title: Update Notices
 
 # Update Notices
 
+## 2026-12-27 Update Notice
+
+Hello, I'm the app developer.
+
+This update adds **"My constellations"**, where stars join into a constellation as you finish to-dos, and a **"Space map"** that lights up as your constellations add up. It also adds a morning reminder, sent only to those who want it, and fixes several inconveniences in the Timetable, notifications and Windows app updates. The changes are included in **version 1.0.119**, so please update to the latest version. After the store review, the update should be available on the 27th, or on the 28th at the latest.
+
+## Update Details
+
+1. **Finishing to-dos in the "Timetable" now joins stars into a constellation.** A small night sky has appeared at the top right of the screen, where the ★ count used to be.
+   - Once 3 to 6 stars are joined, a constellation is complete, and you can give it a name of your own. The first thing you finish each day counts for two steps, and you can go up to five steps a day.
+   - Tap the night sky, and **"Which star comes next?"** shows two things you could do now. Pick one, and that to-do is marked in the Timetable.
+   - You can find the ★ count and **"My Galaxy"** by tapping this night sky.
+   - If you prefer the ★ count as before, turn off **"Show my constellation in the timetable"** in **"More"** › **"Advanced settings"**. Your stars keep adding up even while it is off, and you can see them under **"View my constellations"** right below it.
+2. **The "My Galaxy" screen now has a "Space map".** Tap **"My constellations"** on the **"Galaxy \| My constellations"** button at the top of the screen to open it. Every six constellations fully light up one place, and there are 24 places in all. The existing "Constellation collection", which gathers the stars from your boxes, has been renamed **"Cosmic constellations"**.
+3. **You can get one reminder in the morning.** After your first constellation is complete, the app asks whether you'd like it, and sends it only if you say yes. If you don't open the app for a few days, the reminder takes a break too. You can turn it on or off in **"More"** › **"Notifications"** › **"Morning Reminder"**. In the Windows app, it appears only while the program is running.
+4. **Fixed several inconveniences on the "Timetable" screen.**
+   - Tapping the check on a finished routine again now clears all of its checks. If you did it by mistake, tap **"Undo"**. Stars you already received stay, and checking it again does not give them twice.
+   - The **"Shared"** tab can now be viewed on other dates. Past dates show what was finished that day, and future dates show what is left. You can check items off only on today's date.
+   - The message shown when you view a past date has moved below the calendar, so the calendar no longer moves up and down when you switch dates.
+   - Fixed the year and month at the top of the screen being cut off when a reward box was showing.
+   - The movement when to-dos appear or when you switch tabs now always goes from top to bottom.
+   - Fixed a to-do showing as deleted if midnight passed while you were editing it, and an issue where undoing a quickly added to-do could delete a different one.
+5. **Fixed notifications not arriving after newly installing the app on a phone (Android app).** After you install the app and sign in, if you have reminders turned on, the app asks once whether you'd like to get them on this phone too. Also fixed reminders for to-dos loaded by signing in not going off until you restarted the app (including in the Windows app).
+6. **The Windows app can now be updated right inside the app.** Tap **"Update Now"** in the new version message, and the app downloads and installs the update itself. This works from the next update, once you have installed this version. If this update gets stuck, please quit the app completely and get it again from the Microsoft Store.
+7. **You can use the app on both your phone and your PC.** In the Android app, go to **"More"** › **"Get the Windows app"** to send a link to your PC. In the Windows app, go to **"More"** › **"Get the Android app"** and scan the QR code with your phone. Both apps are free to download; keeping your to-dos in sync between the two devices requires Pro.
+
+If something isn't working well or there's something you'd like to see changed, please let me know through **"More"** › **"Contact & Feedback"** › **"Quick Feedback"** in the app or by email ([skadldh@gmail.com](mailto:skadldh@gmail.com)). I read every piece of feedback and will do my best to reflect as much of it as I can.
+
+Thank you.
+
+---
+
 ## 2026-12-24 Update Notice
 
 Hello, I'm the app developer.
